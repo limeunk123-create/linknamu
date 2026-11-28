@@ -25,7 +25,7 @@ export type Profile = {
 
 export const profile: Profile = {
   name: "임은경",
-  title: "대표",
+  title: "",
   role: "안행119",
   bio: "소방취업센터 - 채용정보 · 인재매칭\n이력서 / 면접 코칭 · 헤드헌팅",
   photo: "/logo.png",
